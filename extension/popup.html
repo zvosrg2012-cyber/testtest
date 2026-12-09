@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="logo">VPN<span>KEYS</span></div>
+      <div class="badge" id="status-badge">ОТКЛЮЧЕНО</div>
+    </header>
+
+    <div class="power-section">
+      <button id="power-btn" class="power-btn off">
+        <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="2.2" fill="none">
+          <path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path>
+          <line x1="12" y1="2" x2="12" y2="12"></line>
+        </svg>
+      </button>
+      <div class="timer" id="timer">00:00:00</div>
+      <div class="current-ip" id="ip-display">IP: проверка...</div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <span>Локация / Сервер</span>
+        <button id="refresh-btn" title="Обновить список с GitHub / подписки">↻</button>
+      </div>
+      <select id="server-select">
+        <option value="">Загрузка серверов...</option>
+      </select>
+      <div class="hint" id="bridge-status">Проверка локального ядра...</div>
+    </div>
+
+    <details class="settings">
+      <summary>Источник ключей (GitHub / Подписка)</summary>
+      <label>Ссылка на подписку или raw.githubusercontent.com:</label>
+      <input type="text" id="sub-url" value="https://vpnkeys.me/sub/happ/for_russia">
+      <button id="save-settings-btn" class="save-btn">Обновить источник</button>
+    </details>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
